@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://videoai-4you.vercel.app/sitemap.xml

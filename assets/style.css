@@ -38,6 +38,10 @@ body {
 }
 
 img { max-width: 100%; height: auto; display: block; }
+/* WebP files share a 780x1688 canvas with the picture at the top; crop to the real picture ratio. */
+img[src$=".webp"] { object-fit: cover; object-position: top; }
+.hero-visual img { aspect-ratio: 3072 / 1500; }
+.shot, .gallery img { aspect-ratio: 9 / 16; }
 a { color: var(--brand-3); text-decoration: none; }
 a:hover { text-decoration: underline; }
 h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; font-weight: 700; letter-spacing: -0.01em; }
